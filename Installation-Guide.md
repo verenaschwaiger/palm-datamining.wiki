@@ -5,8 +5,18 @@ This project was implemented with RStudio.
 ## Packages
 In order to run the code, the following packages will have to be installed via the package manager:
 
-* Shiny
-* 
+* shiny
+* data.table
+* tm
+* wordcloud
+* dbscan
+* cluster
+* RODBC
+* stringdist
+* dplyr
+* klaR
+* NbClust
+* clusterCrit
 
 # Preparing Data
 Before running one of the applications, you will first have to import the necessary tables from _PALM's_ SQL database and store them in data frames. To accomplish this, go through the following steps:
