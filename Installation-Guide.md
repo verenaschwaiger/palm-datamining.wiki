@@ -17,6 +17,8 @@ In order to run the code, the following packages will have to be installed via t
 * klaR
 * NbClust
 * clusterCrit
+* DT
+* RWeka
 
 # Preparing Data
 Before running one of the applications, you will first have to import the necessary tables from _PALM's_ SQL database and store them in data frames. To accomplish this, go through the following steps:
@@ -29,4 +31,6 @@ Open _databasetests.R_. Go to line XX and change the listed information accordin
 3. Run _databasetests.R_ once to import the relevant tables as data frames into your R working environment
 
 # Running Applications
-Navigate to an application folder. For Shiny applications, the three important files are server.R (implementation of reactive functions etc.), global.R (will be run first) and ui.R (user interface setup). Any of these can be run with _XX_ to start the application.
+Navigate to an application folder. 
+Before running a Shiny application, run the file runfirst.R, which can be found in each folder with a Shiny application.
+For Shiny applications, the three important files are server.R (implementation of reactive functions etc.), global.R (will be run first) and ui.R (user interface setup). Any of these can be run with the _Run App_ button to start the application.
